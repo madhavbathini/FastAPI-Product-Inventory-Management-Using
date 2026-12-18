@@ -8,7 +8,7 @@ const api = axios.create({
 });
 
 function App() {
-  const [products, setProducts] = useState([]);
+  const [products, setProducts] = useState([]); 
   const [form, setForm] = useState({
     id: "",
     name: "",
@@ -199,7 +199,7 @@ function App() {
       <header className="topbar">
         <div className="brand">
           <span className="brand-badge">📦</span>
-          <h1>Telusko Trac</h1>
+          <h1>Inventory Management</h1>
         </div>
         <div className="top-actions">
           <button className="btn btn-light" onClick={fetchProducts} disabled={loading}>
