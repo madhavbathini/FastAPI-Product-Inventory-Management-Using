@@ -2,6 +2,8 @@
 
 A full-stack product inventory app. A **FastAPI + PostgreSQL** backend exposes a REST API, and a **React** frontend lets you add, edit, delete, search and sort products.
 
+<img width="1916" height="944" alt="image" src="https://github.com/user-attachments/assets/5223e43d-a221-4e60-9415-635e1b310392" />
+
 ## Features
 
 - Create, read, update and delete products (full CRUD)
